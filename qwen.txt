@@ -1,0 +1,778 @@
+Processing Requirement ID: REQ-001
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
+⚠️ Error processing ID REQ-001: name 'unittest' is not defined
+
+Processing Requirement ID: REQ-002
+.F..
+======================================================================
+FAIL: test_extreme_input (__main__.TestComputeHeadlightStatus.test_extreme_input)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpqqd88mgg.py", line 16, in test_extreme_input
+    self.assertEqual(compute_HeadlightStatus(-1), -1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'ON' != -1
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.006s
+
+FAILED (failures=1)
+.F..
+======================================================================
+FAIL: test_extreme_input (__main__.TestComputeHeadlightStatus.test_extreme_input)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmp1kc3wxz5.py", line 16, in test_extreme_input
+    self.assertEqual(compute_HeadlightStatus(-1), -1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'ON' != -1
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.005s
+
+FAILED (failures=1)
+ID: REQ-002
+Initial Metrics: {'line_coverage': 94.74, 'branch_coverage': 66.67, 'total_test_cases': 4, 'avg_asserts_per_test': 1.0, 'assertion_type_diversity': 2, 'percent_tests_using_assertRaises': 0.0}
+Updated Metrics: {'line_coverage': 94.74, 'branch_coverage': 66.67, 'total_test_cases': 4, 'avg_asserts_per_test': 1.0, 'assertion_type_diversity': 2, 'percent_tests_using_assertRaises': 0.0}
+
+Processing Requirement ID: REQ-003
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK
+ID: REQ-003
+Initial Metrics: {'line_coverage': 100.0, 'branch_coverage': 83.33, 'total_test_cases': 3, 'avg_asserts_per_test': 1.67, 'assertion_type_diversity': 2, 'percent_tests_using_assertRaises': 0.0}
+Updated Metrics: {'line_coverage': 92.86, 'branch_coverage': 66.67, 'total_test_cases': 1, 'avg_asserts_per_test': 2.0, 'assertion_type_diversity': 1, 'percent_tests_using_assertRaises': 0.0}
+
+Processing Requirement ID: REQ-004
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK
+ID: REQ-004
+Initial Metrics: {'line_coverage': 100.0, 'branch_coverage': 75.0, 'total_test_cases': 3, 'avg_asserts_per_test': 1.67, 'assertion_type_diversity': 1, 'percent_tests_using_assertRaises': 0.0}
+Updated Metrics: {'line_coverage': 100.0, 'branch_coverage': 75.0, 'total_test_cases': 4, 'avg_asserts_per_test': 1.5, 'assertion_type_diversity': 1, 'percent_tests_using_assertRaises': 0.0} 
+
+Processing Requirement ID: REQ-005
+FFF..
+======================================================================
+FAIL: test_boundary_case_below_threshold (__main__.TestWasherFluidWarning.test_boundary_case_below_threshold)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpeekypos8.py", line 14, in test_boundary_case_below_threshold
+    self.assertEqual(compute_WasherFluidWarning(0.1), 1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0 != 1
+
+======================================================================
+FAIL: test_boundary_case_exact_value (__main__.TestWasherFluidWarning.test_boundary_case_exact_value)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpeekypos8.py", line 16, in test_boundary_case_exact_value
+    self.assertEqual(compute_WasherFluidWarning(-1), -1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != -1
+
+======================================================================
+FAIL: test_extreme_negative_input (__main__.TestWasherFluidWarning.test_extreme_negative_input)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpeekypos8.py", line 18, in test_extreme_negative_input
+    with self.assertRaises(ValueError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.006s
+
+FAILED (failures=3)
+FFF..
+======================================================================
+FAIL: test_boundary_case_below_threshold (__main__.TestWasherFluidWarning.test_boundary_case_below_threshold)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpkwu4el09.py", line 14, in test_boundary_case_below_threshold
+    self.assertEqual(compute_WasherFluidWarning(0.1), 1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0 != 1
+
+======================================================================
+FAIL: test_boundary_case_exact_value (__main__.TestWasherFluidWarning.test_boundary_case_exact_value)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpkwu4el09.py", line 16, in test_boundary_case_exact_value
+    self.assertEqual(compute_WasherFluidWarning(-1), -1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != -1
+
+======================================================================
+FAIL: test_extreme_negative_input (__main__.TestWasherFluidWarning.test_extreme_negative_input)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpkwu4el09.py", line 18, in test_extreme_negative_input
+    with self.assertRaises(ValueError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.005s
+
+FAILED (failures=3)
+ID: REQ-005
+Initial Metrics: {'line_coverage': 95.65, 'branch_coverage': 66.67, 'total_test_cases': 5, 'avg_asserts_per_test': 1.0, 'assertion_type_diversity': 2, 'percent_tests_using_assertRaises': 40.0}
+Updated Metrics: {'line_coverage': 95.65, 'branch_coverage': 66.67, 'total_test_cases': 5, 'avg_asserts_per_test': 1.0, 'assertion_type_diversity': 2, 'percent_tests_using_assertRaises': 40.0}
+
+Processing Requirement ID: REQ-006
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
+..F.
+======================================================================
+FAIL: test_unexpected_input_type (__main__.TestComputeDoorAjarWarning.test_unexpected_input_type)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpzpntoyot.py", line 16, in test_unexpected_input_type
+    with self.assertRaises(TypeError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+AssertionError: TypeError not raised
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.005s
+
+FAILED (failures=1)
+ID: REQ-006
+Initial Metrics: {'line_coverage': 100.0, 'branch_coverage': 83.33, 'total_test_cases': 3, 'avg_asserts_per_test': 1.67, 'assertion_type_diversity': 2, 'percent_tests_using_assertRaises': 0.0}
+Updated Metrics: {'line_coverage': 91.3, 'branch_coverage': 83.33, 'total_test_cases': 4, 'avg_asserts_per_test': 1.5, 'assertion_type_diversity': 3, 'percent_tests_using_assertRaises': 25.0}
+
+Processing Requirement ID: REQ-007
+FF..
+======================================================================
+FAIL: test_boundary_case (__main__.TestBatteryStatus.test_boundary_case)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmp08al3m8q.py", line 14, in test_boundary_case
+    self.assertEqual(compute_BatteryStatus(11.5), 'LOW')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'OK' != 'LOW'
+- OK
++ LOW
+
+
+======================================================================
+FAIL: test_extreme_input (__main__.TestBatteryStatus.test_extreme_input)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmp08al3m8q.py", line 16, in test_extreme_input
+    self.assertEqual(compute_BatteryStatus(-1), 'INVALID')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'LOW' != 'INVALID'
+- LOW
++ INVALID
+
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.007s
+
+FAILED (failures=2)
+FF....
+======================================================================
+FAIL: test_boundary_case (__main__.TestBatteryStatus.test_boundary_case)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpmdsl7h_4.py", line 14, in test_boundary_case
+    self.assertEqual(compute_BatteryStatus(11.5), 'LOW')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'OK' != 'LOW'
+- OK
++ LOW
+
+
+======================================================================
+FAIL: test_extreme_input (__main__.TestBatteryStatus.test_extreme_input)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpmdsl7h_4.py", line 16, in test_extreme_input
+    self.assertEqual(compute_BatteryStatus(-1), 'INVALID')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'LOW' != 'INVALID'
+- LOW
++ INVALID
+
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.006s
+
+FAILED (failures=2)
+ID: REQ-007
+Initial Metrics: {'line_coverage': 94.74, 'branch_coverage': 66.67, 'total_test_cases': 4, 'avg_asserts_per_test': 1.0, 'assertion_type_diversity': 1, 'percent_tests_using_assertRaises': 0.0}
+Updated Metrics: {'line_coverage': 95.83, 'branch_coverage': 66.67, 'total_test_cases': 6, 'avg_asserts_per_test': 1.0, 'assertion_type_diversity': 2, 'percent_tests_using_assertRaises': 16.67}
+
+Processing Requirement ID: REQ-008
+FF...
+======================================================================
+FAIL: test_boundary_case (__main__.TestComputeOilPressureWarning.test_boundary_case)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpz9h_a48z.py", line 14, in test_boundary_case
+    self.assertEqual(compute_OilPressureWarning(20), 1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: None != 1
+
+======================================================================
+FAIL: test_edge_case (__main__.TestComputeOilPressureWarning.test_edge_case)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpz9h_a48z.py", line 16, in test_edge_case
+    self.assertEqual(compute_OilPressureWarning(-1), -1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != -1
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.005s
+
+FAILED (failures=2)
+FF...
+======================================================================
+FAIL: test_boundary_case_at_threshold (__main__.TestComputeOilPressureWarning.test_boundary_case_at_threshold)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmp0fq4mtbs.py", line 14, in test_boundary_case_at_threshold
+    self.assertEqual(compute_OilPressureWarning(20), 1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: None != 1
+
+======================================================================
+FAIL: test_edge_case_negative_value (__main__.TestComputeOilPressureWarning.test_edge_case_negative_value)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmp0fq4mtbs.py", line 16, in test_edge_case_negative_value
+    self.assertEqual(compute_OilPressureWarning(-1), -1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != -1
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.008s
+
+FAILED (failures=2)
+ID: REQ-008
+Initial Metrics: {'line_coverage': 95.65, 'branch_coverage': 66.67, 'total_test_cases': 5, 'avg_asserts_per_test': 1.2, 'assertion_type_diversity': 2, 'percent_tests_using_assertRaises': 20.0}
+Updated Metrics: {'line_coverage': 95.83, 'branch_coverage': 66.67, 'total_test_cases': 5, 'avg_asserts_per_test': 1.4, 'assertion_type_diversity': 3, 'percent_tests_using_assertRaises': 20.0}
+
+Processing Requirement ID: REQ-009
+..F
+======================================================================
+FAIL: test_unexpected_input (__main__.TestUpdateHandbrakeIndicator.test_unexpected_input)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpk2662qj0.py", line 11, in test_unexpected_input
+    with self.assertRaises(TypeError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+AssertionError: TypeError not raised
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.005s
+
+FAILED (failures=1)
+..F
+======================================================================
+FAIL: test_unexpected_input (__main__.TestUpdateHandbrakeIndicator.test_unexpected_input)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpxsexfcrl.py", line 11, in test_unexpected_input
+    with self.assertRaises(TypeError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+AssertionError: TypeError not raised
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.005s
+
+FAILED (failures=1)
+ID: REQ-009
+Initial Metrics: {'line_coverage': 100.0, 'branch_coverage': 50.0, 'total_test_cases': 3, 'avg_asserts_per_test': 1.0, 'assertion_type_diversity': 2, 'percent_tests_using_assertRaises': 33.33}
+Updated Metrics: {'line_coverage': 100.0, 'branch_coverage': 50.0, 'total_test_cases': 3, 'avg_asserts_per_test': 1.0, 'assertion_type_diversity': 2, 'percent_tests_using_assertRaises': 33.33}
+
+Processing Requirement ID: REQ-010
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.002s
+
+OK
+ID: REQ-010
+Initial Metrics: {'line_coverage': 100.0, 'branch_coverage': 83.33, 'total_test_cases': 4, 'avg_asserts_per_test': 1.0, 'assertion_type_diversity': 2, 'percent_tests_using_assertRaises': 0.0}
+Updated Metrics: {'line_coverage': 100.0, 'branch_coverage': 83.33, 'total_test_cases': 5, 'avg_asserts_per_test': 1.0, 'assertion_type_diversity': 3, 'percent_tests_using_assertRaises': 20.0}
+
+Processing Requirement ID: REQ-011
+FF.
+======================================================================
+FAIL: test_boundary_case (__main__.TestEngineTempStatus.test_boundary_case)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpoy7293w2.py", line 16, in test_boundary_case
+    self.assertEqual(classify_EngineTempStatus(60), 'COLD')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'NORMAL' != 'COLD'
+- NORMAL
++ COLD
+
+
+======================================================================
+FAIL: test_extreme_input (__main__.TestEngineTempStatus.test_extreme_input)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpoy7293w2.py", line 19, in test_extreme_input
+    self.assertEqual(classify_EngineTempStatus(-41), 'INVALID')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'COLD' != 'INVALID'
+- COLD
++ INVALID
+
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.005s
+
+FAILED (failures=2)
+FF..
+======================================================================
+FAIL: test_boundary_cases (__main__.TestEngineTempStatus.test_boundary_cases)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmppfbxjcey.py", line 16, in test_boundary_cases
+    self.assertEqual(classify_EngineTempStatus(60), 'COLD')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'NORMAL' != 'COLD'
+- NORMAL
++ COLD
+
+
+======================================================================
+FAIL: test_extreme_inputs (__main__.TestEngineTempStatus.test_extreme_inputs)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmppfbxjcey.py", line 19, in test_extreme_inputs
+    self.assertEqual(classify_EngineTempStatus(-41), 'INVALID')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'COLD' != 'INVALID'
+- COLD
++ INVALID
+
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.007s
+
+FAILED (failures=2)
+ID: REQ-011
+Initial Metrics: {'line_coverage': 80.95, 'branch_coverage': 62.5, 'total_test_cases': 3, 'avg_asserts_per_test': 1.67, 'assertion_type_diversity': 1, 'percent_tests_using_assertRaises': 0.0}
+Updated Metrics: {'line_coverage': 83.33, 'branch_coverage': 62.5, 'total_test_cases': 4, 'avg_asserts_per_test': 1.5, 'assertion_type_diversity': 2, 'percent_tests_using_assertRaises': 25.0}
+
+Processing Requirement ID: REQ-012
+FFF..
+======================================================================
+FAIL: test_boundary_high (__main__.TestHeadlampLevel.test_boundary_high)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpd8dt4fkw.py", line 18, in test_boundary_high
+    self.assertEqual(compute_HeadlampLevel(1000), 0)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 0
+
+======================================================================
+FAIL: test_boundary_low (__main__.TestHeadlampLevel.test_boundary_low)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpd8dt4fkw.py", line 16, in test_boundary_low
+    self.assertEqual(compute_HeadlampLevel(300), 2)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 2
+
+======================================================================
+FAIL: test_extreme_negative (__main__.TestHeadlampLevel.test_extreme_negative)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpd8dt4fkw.py", line 20, in test_extreme_negative
+    self.assertEqual(compute_HeadlampLevel(-1), -1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 2 != -1
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.006s
+
+FAILED (failures=3)
+FFF...
+======================================================================
+FAIL: test_boundary_high (__main__.TestHeadlampLevel.test_boundary_high)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpfeni03pa.py", line 18, in test_boundary_high
+    self.assertEqual(compute_HeadlampLevel(1000), 0)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 0
+
+======================================================================
+FAIL: test_boundary_low (__main__.TestHeadlampLevel.test_boundary_low)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpfeni03pa.py", line 16, in test_boundary_low
+    self.assertEqual(compute_HeadlampLevel(300), 2)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 2
+
+======================================================================
+FAIL: test_extreme_negative (__main__.TestHeadlampLevel.test_extreme_negative)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpfeni03pa.py", line 20, in test_extreme_negative
+    self.assertEqual(compute_HeadlampLevel(-1), -1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 2 != -1
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.006s
+
+FAILED (failures=3)
+ID: REQ-012
+Initial Metrics: {'line_coverage': 95.65, 'branch_coverage': 75.0, 'total_test_cases': 5, 'avg_asserts_per_test': 1.0, 'assertion_type_diversity': 1, 'percent_tests_using_assertRaises': 0.0}
+Updated Metrics: {'line_coverage': 96.15, 'branch_coverage': 75.0, 'total_test_cases': 6, 'avg_asserts_per_test': 1.0, 'assertion_type_diversity': 2, 'percent_tests_using_assertRaises': 16.67}
+
+Processing Requirement ID: REQ-013
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
+ID: REQ-013
+Initial Metrics: {'line_coverage': 95.24, 'branch_coverage': 75.0, 'total_test_cases': 3, 'avg_asserts_per_test': 1.67, 'assertion_type_diversity': 1, 'percent_tests_using_assertRaises': 0.0}
+Updated Metrics: {'line_coverage': 100.0, 'branch_coverage': 87.5, 'total_test_cases': 3, 'avg_asserts_per_test': 1.67, 'assertion_type_diversity': 1, 'percent_tests_using_assertRaises': 0.0}
+
+Processing Requirement ID: REQ-014
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.002s
+
+OK
+.F....
+======================================================================
+FAIL: test_brake_and_clutch_pressed (__main__.TestCruiseControlReady.test_brake_and_clutch_pressed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmponm9dve4.py", line 21, in test_brake_and_clutch_pressed
+    with self.assertRaises(ValueError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.004s
+
+FAILED (failures=1)
+ID: REQ-014
+Initial Metrics: {'line_coverage': 100.0, 'branch_coverage': 75.0, 'total_test_cases': 5, 'avg_asserts_per_test': 1.2, 'assertion_type_diversity': 1, 'percent_tests_using_assertRaises': 0.0}
+Updated Metrics: {'line_coverage': 100.0, 'branch_coverage': 75.0, 'total_test_cases': 6, 'avg_asserts_per_test': 1.17, 'assertion_type_diversity': 2, 'percent_tests_using_assertRaises': 16.67}
+
+Processing Requirement ID: REQ-015
+.F.
+======================================================================
+FAIL: test_extreme_input (__main__.TestComputeTransOilTempWarning.test_extreme_input)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpdz_kx032.py", line 16, in test_extreme_input
+    self.assertEqual(compute_TransOilTempWarning(-40), -1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0 != -1
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.004s
+
+FAILED (failures=1)
+.F.E
+======================================================================
+ERROR: test_unexpected_input (__main__.TestComputeTransOilTempWarning.test_unexpected_input)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpdgs7ul7q.py", line 19, in test_unexpected_input
+    compute_TransOilTempWarning('abc')
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\fairo\AppData\Local\Temp\tmpdgs7ul7q.py", line 3, in compute_TransOilTempWarning
+    if TransOilTemp > 120:
+       ^^^^^^^^^^^^^^^^^^
+TypeError: '>' not supported between instances of 'str' and 'int'
+
+======================================================================
+FAIL: test_extreme_input (__main__.TestComputeTransOilTempWarning.test_extreme_input)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpdgs7ul7q.py", line 16, in test_extreme_input
+    self.assertEqual(compute_TransOilTempWarning(-40), -1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0 != -1
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.005s
+
+FAILED (failures=1, errors=1)
+ID: REQ-015
+Initial Metrics: {'line_coverage': 88.89, 'branch_coverage': 50.0, 'total_test_cases': 3, 'avg_asserts_per_test': 1.0, 'assertion_type_diversity': 1, 'percent_tests_using_assertRaises': 0.0}
+Updated Metrics: {'line_coverage': 90.48, 'branch_coverage': 50.0, 'total_test_cases': 4, 'avg_asserts_per_test': 1.0, 'assertion_type_diversity': 2, 'percent_tests_using_assertRaises': 25.0}
+
+Processing Requirement ID: REQ-016
+.FF.
+======================================================================
+FAIL: test_boundary_normal (__main__.TestDetermineChargingState.test_boundary_normal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmp9jmjf4sh.py", line 17, in test_boundary_normal
+    self.assertEqual(determine_ChargingState(50), 'FAST CHARGE')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'NORMAL' != 'FAST CHARGE'
+- NORMAL
++ FAST CHARGE
+
+
+======================================================================
+FAIL: test_extreme_values (__main__.TestDetermineChargingState.test_extreme_values)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmp9jmjf4sh.py", line 22, in test_extreme_values
+    self.assertEqual(determine_ChargingState(-2), 'INVALID')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'FAST CHARGE' != 'INVALID'
+- FAST CHARGE
++ INVALID
+
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.010s
+
+FAILED (failures=2)
+..FF.
+======================================================================
+FAIL: test_boundary_normal (__main__.TestDetermineChargingState.test_boundary_normal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpbkgw4iqh.py", line 17, in test_boundary_normal
+    self.assertEqual(determine_ChargingState(50), 'FAST CHARGE')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'NORMAL' != 'FAST CHARGE'
+- NORMAL
++ FAST CHARGE
+
+
+======================================================================
+FAIL: test_extreme_values (__main__.TestDetermineChargingState.test_extreme_values)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpbkgw4iqh.py", line 22, in test_extreme_values
+    self.assertEqual(determine_ChargingState(-2), 'INVALID')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'FAST CHARGE' != 'INVALID'
+- FAST CHARGE
++ INVALID
+
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.007s
+
+FAILED (failures=2)
+ID: REQ-016
+Initial Metrics: {'line_coverage': 100.0, 'branch_coverage': 87.5, 'total_test_cases': 4, 'avg_asserts_per_test': 1.5, 'assertion_type_diversity': 1, 'percent_tests_using_assertRaises': 0.0}
+Updated Metrics: {'line_coverage': 100.0, 'branch_coverage': 87.5, 'total_test_cases': 5, 'avg_asserts_per_test': 1.6, 'assertion_type_diversity': 2, 'percent_tests_using_assertRaises': 20.0}
+
+Processing Requirement ID: REQ-017
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK
+...F
+======================================================================
+FAIL: test_unexpected_input (__main__.TestTurnIndicatorStatus.test_unexpected_input)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpgs9hjivs.py", line 23, in test_unexpected_input
+    with self.assertRaises(ValueError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.005s
+
+FAILED (failures=1)
+ID: REQ-017
+Initial Metrics: {'line_coverage': 100.0, 'branch_coverage': 87.5, 'total_test_cases': 4, 'avg_asserts_per_test': 1.0, 'assertion_type_diversity': 1, 'percent_tests_using_assertRaises': 0.0}
+Updated Metrics: {'line_coverage': 100.0, 'branch_coverage': 87.5, 'total_test_cases': 4, 'avg_asserts_per_test': 1.0, 'assertion_type_diversity': 2, 'percent_tests_using_assertRaises': 25.0}
+
+Processing Requirement ID: REQ-018
+.F.
+======================================================================
+FAIL: test_extreme_input (__main__.TestComputeAirbagDeployReady.test_extreme_input)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmp_deppd7s.py", line 15, in test_extreme_input
+    with self.assertRaises(TypeError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+AssertionError: TypeError not raised
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.004s
+
+FAILED (failures=1)
+..FFFF.
+======================================================================
+FAIL: test_extreme_input_float_impact_sensor (__main__.TestComputeAirbagDeployReady.test_extreme_input_float_impact_sensor)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpcvto1pfy.py", line 25, in test_extreme_input_float_impact_sensor
+    with self.assertRaises(TypeError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+AssertionError: TypeError not raised
+
+======================================================================
+FAIL: test_extreme_input_float_seatbelt_status (__main__.TestComputeAirbagDeployReady.test_extreme_input_float_seatbelt_status)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpcvto1pfy.py", line 22, in test_extreme_input_float_seatbelt_status
+    with self.assertRaises(TypeError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+AssertionError: TypeError not raised
+
+======================================================================
+FAIL: test_extreme_input_non_integer_impact_sensor (__main__.TestComputeAirbagDeployReady.test_extreme_input_non_integer_impact_sensor)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpcvto1pfy.py", line 19, in test_extreme_input_non_integer_impact_sensor
+    with self.assertRaises(TypeError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+AssertionError: TypeError not raised
+
+======================================================================
+FAIL: test_extreme_input_non_integer_seatbelt_status (__main__.TestComputeAirbagDeployReady.test_extreme_input_non_integer_seatbelt_status)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpcvto1pfy.py", line 16, in test_extreme_input_non_integer_seatbelt_status
+    with self.assertRaises(TypeError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+AssertionError: TypeError not raised
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.007s
+
+FAILED (failures=4)
+ID: REQ-018
+Initial Metrics: {'line_coverage': 80.95, 'branch_coverage': 75.0, 'total_test_cases': 3, 'avg_asserts_per_test': 2.0, 'assertion_type_diversity': 2, 'percent_tests_using_assertRaises': 33.33}
+Updated Metrics: {'line_coverage': 100.0, 'branch_coverage': 75.0, 'total_test_cases': 7, 'avg_asserts_per_test': 1.0, 'assertion_type_diversity': 2, 'percent_tests_using_assertRaises': 57.14}
+
+Processing Requirement ID: REQ-019
+.F.
+======================================================================
+FAIL: test_extreme_input_type_error (__main__.TestComputeHillStartAssist.test_extreme_input_type_error)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmp__skpvah.py", line 19, in test_extreme_input_type_error
+    with self.assertRaises(TypeError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+AssertionError: TypeError not raised
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.005s
+
+FAILED (failures=1)
+..F..
+======================================================================
+FAIL: test_extreme_input_type_error (__main__.TestComputeHillStartAssist.test_extreme_input_type_error)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmpqny8akzg.py", line 19, in test_extreme_input_type_error
+    with self.assertRaises(TypeError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+AssertionError: TypeError not raised
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.005s
+
+FAILED (failures=1)
+ID: REQ-019
+Initial Metrics: {'line_coverage': 90.48, 'branch_coverage': 75.0, 'total_test_cases': 3, 'avg_asserts_per_test': 1.0, 'assertion_type_diversity': 2, 'percent_tests_using_assertRaises': 33.33}
+Updated Metrics: {'line_coverage': 92.59, 'branch_coverage': 75.0, 'total_test_cases': 5, 'avg_asserts_per_test': 1.0, 'assertion_type_diversity': 2, 'percent_tests_using_assertRaises': 20.0}
+
+Processing Requirement ID: REQ-020
+F..
+======================================================================
+FAIL: test_boundary_case (__main__.TestComputeDriveMode.test_boundary_case)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmptohfreat.py", line 16, in test_boundary_case
+    self.assertEqual(compute_DriveMode(30), 'ECO')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'NORMAL' != 'ECO'
+- NORMAL
++ ECO
+
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.005s
+
+FAILED (failures=1)
+F.FF.
+======================================================================
+FAIL: test_boundary_case (__main__.TestComputeDriveMode.test_boundary_case)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmp4o5i36yv.py", line 16, in test_boundary_case
+    self.assertEqual(compute_DriveMode(30), 'ECO')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'NORMAL' != 'ECO'
+- NORMAL
++ ECO
+
+
+======================================================================
+FAIL: test_invalid_input_large (__main__.TestComputeDriveMode.test_invalid_input_large)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmp4o5i36yv.py", line 25, in test_invalid_input_large
+    with self.assertRaises(ValueError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_invalid_input_negative (__main__.TestComputeDriveMode.test_invalid_input_negative)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fairo\AppData\Local\Temp\tmp4o5i36yv.py", line 22, in test_invalid_input_negative
+    with self.assertRaises(ValueError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.013s
+
+FAILED (failures=3)
+ID: REQ-020
+Initial Metrics: {'line_coverage': 90.48, 'branch_coverage': 75.0, 'total_test_cases': 3, 'avg_asserts_per_test': 1.67, 'assertion_type_diversity': 1, 'percent_tests_using_assertRaises': 0.0}
+Updated Metrics: {'line_coverage': 96.3, 'branch_coverage': 87.5, 'total_test_cases': 5, 'avg_asserts_per_test': 1.4, 'assertion_type_diversity': 2, 'percent_tests_using_assertRaises': 40.0} 

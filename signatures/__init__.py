@@ -1,1 +1,1 @@
-from .signatures import RequirementFunctionSignature, TestCaseGeneratorSignature
+from .signatures import RequirementFunctionSignature, TestCaseGeneratorSignature, ScriptifyTestSuiteSignature
